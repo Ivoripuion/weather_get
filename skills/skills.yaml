@@ -1,0 +1,7 @@
+# OpenClaw Skills Configuration
+
+skills:
+  - name: data-sync
+    path: ./data-sync
+    entry: skill.md
+    enabled: true
